@@ -28,7 +28,7 @@ export const HeroSection = () => {
     </a>
 </div>
 <div className="pt-4 animate-fade-in-delay-5">
-    <a href="#projects" className="cosmic-button">
+    <a href="https://github.com/yashfakhan-rgb" target="_blank" className="cosmic-button">
         My Github
     </a>
 </div>

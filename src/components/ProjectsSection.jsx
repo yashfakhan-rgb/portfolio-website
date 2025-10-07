@@ -23,7 +23,7 @@ const projects = [
       "A modern, responsive portfolio website showcasing projects and skills with smooth animations and dark mode support.",
     technologies: ["React", "Vite", "Tailwind CSS", "Lucide Icons"],
     githubLink: "https://github.com/yashfakhan-rgb/portfolio-website",
-    liveLink: "#",
+    liveLink: "https://portfolio-website-qy7c.vercel.app/",
   },
 ];
 
