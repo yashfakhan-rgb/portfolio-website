@@ -6,7 +6,7 @@ const projects = [
     description:
       "A dynamic book library application that allows users to organize, track, and manage their personal book collections with custom categories and reading status.",
     technologies: ["React", "JavaScript", "Tailwind CSS", "LocalStorage"],
-    githubLink: "https://github.com/yourusername/book-library",
+    githubLink: "https://github.com/yashfakhan-rgb/bookstoreclone",
     liveLink: null,
   },
   {
@@ -14,7 +14,7 @@ const projects = [
     description:
       "A full-featured e-commerce platform for fashion retail with shopping cart, product filtering, and secure checkout functionality.",
     technologies: ["React", "TypeScript", "Tailwind CSS", "Stripe API"],
-    githubLink: "https://github.com/yourusername/ecommerce-store",
+    githubLink: "https://github.com/yashfakhan-rgb/ecommerce-store",
     liveLink: null,
   },
   {
@@ -22,7 +22,7 @@ const projects = [
     description:
       "A modern, responsive portfolio website showcasing projects and skills with smooth animations and dark mode support.",
     technologies: ["React", "Vite", "Tailwind CSS", "Lucide Icons"],
-    githubLink: "https://github.com/yourusername/portfolio",
+    githubLink: "https://github.com/yashfakhan-rgb/portfolio-website",
     liveLink: "#",
   },
 ];
